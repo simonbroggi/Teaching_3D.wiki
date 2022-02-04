@@ -49,3 +49,4 @@ Mit der option `Selection only` werden nur die Objekte hochgeladen die selektier
 
 [Das exportierte Modell auf Sketchfab](https://skfb.ly/osqTU)
 
+[Sketchfab Upload Dokumentation](https://help.sketchfab.com/hc/en-us/articles/202508836-Uploading?utm_source=website&utm_campaign=upload_hints)
