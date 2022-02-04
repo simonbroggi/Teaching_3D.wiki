@@ -17,7 +17,15 @@ Es gibt ein Plugin, welches in Blender installiert werden kann, um direkt aus Bl
 
 Um es zu installiereh, zuerst die zip Datei runterladen (**nicht** entpacken, Blender kann Plugins direkt von der .zip Datei installieren)
 
-[Sketchfab Blender Plugin](https://github.com/sketchfab/blender-plugin/releases/)
 
+[[/screenshot/blender-to-sketchfab/open-user-prefs.png|image]]
+
+[[screenshot/blender-to-sketchfab/install-addon.png]]
+
+[[screenshot/blender-to-sketchfab/select-addon.png]]
+
+[[screenshot/blender-to-sketchfab/enable-addon.png]]
+
+[[screenshot/blender-to-sketchfab/selection-only-export.png]]
 
 
