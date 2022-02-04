@@ -17,19 +17,19 @@ Es gibt ein Plugin, welches in Blender installiert werden kann, um direkt aus Bl
 
 Um es zu installieren, zuerst die zip Datei runterladen (**nicht** entpacken, Blender kann Plugins direkt von der .zip Datei installieren)
 
-Dann in Blender Edit/Prefferences öffnen
+Dann in Blender `Edit/Prefferences` öffnen
 
 [[/screenshot/blender-to-sketchfab/open-user-prefs.png]]
 
-Links Addons auswählen und Install drücken
+Links `Addons` auswählen und `Install` drücken
 
 [[screenshot/blender-to-sketchfab/install-addon.png]]
 
-Die zuvor runtergeladene .zip Datei auswählen und Install Addon drücken
+Die zuvor runtergeladene .zip Datei auswählen und `Install Addon` drücken
 
 [[screenshot/blender-to-sketchfab/select-addon.png]]
 
-Das installierte Addon muss jetzt mit der Checkbox noch aktiviert werden.
+Das installierte Addon mit der Checkbox aktivieren.
 
 [[screenshot/blender-to-sketchfab/enable-addon.png]]
 
@@ -39,9 +39,10 @@ Um direkt hoch zu laden mit dem zuvor erstellten Account einloggen.
 
 [[screenshot/blender-to-sketchfab/login.png]]
 
-Dann kann unter Export hochgeladen werden.
+Dann kann unter `Export` hochgeladen werden.
 
 [[screenshot/blender-to-sketchfab/selection-only-export.png]]
 
-Wenn die Draft checkbox aktiviert ist wird das 3D Modell nicht gleich veröffentlicht, sondern es können zuerst auf Sketchfab noch diverse Einstellungen gesetzt werden. (Diese können allerdings auch noch nach der Veröffentlichung geändert werden.)
+Wenn die `Draft` checkbox aktiviert ist wird das 3D Modell nicht gleich veröffentlicht, sondern es können zuerst auf Sketchfab noch diverse Einstellungen gesetzt werden. (Diese können allerdings auch noch nach der Veröffentlichung geändert werden.)
 
+Mit der option `Selection only` werden nur die Objekte hochgeladen die selektiert sind. So lässt sich vermeiden das alfällige Hilfsobjekte exportiert werden.
