@@ -46,3 +46,5 @@ Dann kann unter `Export` hochgeladen werden.
 Wenn die `Draft` checkbox aktiviert ist wird das 3D Modell nicht gleich veröffentlicht, sondern es können zuerst auf Sketchfab noch diverse Einstellungen gesetzt werden. (Diese können allerdings auch noch nach der Veröffentlichung geändert werden.)
 
 Mit der option `Selection only` werden nur die Objekte hochgeladen die selektiert sind. So lässt sich vermeiden das alfällige Hilfsobjekte exportiert werden.
+
+[Exported example](https://skfb.ly/osqTU)
