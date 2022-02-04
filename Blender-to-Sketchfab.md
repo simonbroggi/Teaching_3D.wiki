@@ -47,4 +47,5 @@ Wenn die `Draft` checkbox aktiviert ist wird das 3D Modell nicht gleich veröffe
 
 Mit der option `Selection only` werden nur die Objekte hochgeladen die selektiert sind. So lässt sich vermeiden das alfällige Hilfsobjekte exportiert werden.
 
-[Exported example](https://skfb.ly/osqTU)
+[Das exportierte Modell auf Sketchfab](https://skfb.ly/osqTU)
+
