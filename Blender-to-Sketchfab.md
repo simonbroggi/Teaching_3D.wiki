@@ -15,17 +15,33 @@ Der Nachteil dabei ist, dass man nicht nur ausgewählten Inhalt der Blender Date
 
 Es gibt ein Plugin, welches in Blender installiert werden kann, um direkt aus Blender ein Modell auf Sketchfab hochzuladen.
 
-Um es zu installiereh, zuerst die zip Datei runterladen (**nicht** entpacken, Blender kann Plugins direkt von der .zip Datei installieren)
+Um es zu installieren, zuerst die zip Datei runterladen (**nicht** entpacken, Blender kann Plugins direkt von der .zip Datei installieren)
 
+Dann in Blender Edit/Prefferences öffnen
 
-[[/screenshot/blender-to-sketchfab/open-user-prefs.png|image]]
+[[/screenshot/blender-to-sketchfab/open-user-prefs.png]]
+
+Links Addons auswählen und Install drücken
 
 [[screenshot/blender-to-sketchfab/install-addon.png]]
 
+Die zuvor runtergeladene .zip Datei auswählen und Install Addon drücken
+
 [[screenshot/blender-to-sketchfab/select-addon.png]]
+
+Das installierte Addon muss jetzt mit der Checkbox noch aktiviert werden.
 
 [[screenshot/blender-to-sketchfab/enable-addon.png]]
 
+Jetzt kann das Addon im 3D Viewport in der Sidebar (N taste drücken um die Sidebar ein / auszublenden) geöffnet werden.
+
+Um direkt hoch zu laden mit dem zuvor erstellten Account einloggen.
+
+[[screenshot/blender-to-sketchfab/login.png]]
+
+Dann kann unter Export hochgeladen werden.
+
 [[screenshot/blender-to-sketchfab/selection-only-export.png]]
 
+Wenn die Draft checkbox aktiviert ist wird das 3D Modell nicht gleich veröffentlicht, sondern es können zuerst auf Sketchfab noch diverse Einstellungen gesetzt werden. (Diese können allerdings auch noch nach der Veröffentlichung geändert werden.)
 
